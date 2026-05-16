@@ -54,7 +54,7 @@ voice-nlp-studio-python/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/chaitanyasg064/voice-nlp-studio-python.git
+git clone https://github.com/chaitanyasg064/voice-nlp-studio.git
 cd voice-nlp-studio-python
 ```
 
